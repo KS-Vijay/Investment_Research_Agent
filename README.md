@@ -1,6 +1,6 @@
 # AI Investment Research Agent
 
-## Live Link - [https://duediligenceagent.vercel.app](DueDiligenceAI)
+## Live Link - [DueDiligenceAI](https://duediligenceagent.vercel.app)
 
 ## 1. Overview
 
