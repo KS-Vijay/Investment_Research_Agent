@@ -1,0 +1,30 @@
+{
+  "companyName": "Apple",
+  "tickerSymbol": "AAPL",
+  "decision": "Invest",
+  "confidence": 75,
+  "reasoning": [
+    "Apple demonstrates strong financial health with record Q1 2026 sales and net income, driven by robust product demand and high-margin services.",
+    "The 'iPhone 17 Supercycle' is generating staggering demand, particularly for the new ultra-slim model, and driving significant revenue growth, including a 38% surge in Greater China.",
+    "Strategic integration of 'Apple Intelligence' through a multi-year collaboration with Google positions Apple at the forefront of AI innovation without massive capital expenditure.",
+    "The high-margin Services segment continues its strong growth, providing a stable, recurring revenue stream and acting as a significant fortress against hardware cyclicality."
+  ],
+  "risks": [
+    "Significant regulatory challenges, including a civil antitrust lawsuit from the US DOJ and EU Digital Markets Act investigations, could threaten up to 10% of global sales.",
+    "The stock's valuation at a ~34x P/E ratio, nearly 46% above its historical 10-year average, suggests it may be priced for perfection, limiting future upside.",
+    "Supply chain realities, such as rising costs of memory chips and 3nm constraints, could lead to margin compression and impact profitability."
+  ],
+  "businessSummary": "Apple Inc. designs, manufactures, and markets a wide range of consumer electronics globally, including smartphones (iPhone), personal computers (Mac), tablets (iPad), wearables and accessories. The company also sells a variety of related services, forming a significant part of its business model.",
+  "sources": [
+    "https://www.forbes.com/companies/apple",
+    "https://www.reuters.com/markets/companies/AAPL.O",
+    "https://www.barchart.com/story/news/36764171/apple-just-released-a-new-ai-model-should-you-buy-aapl-stock-here",
+    "https://www.nasdaq.com/market-activity/stocks/aapl/news-headlines",
+    "https://finance.yahoo.com/quote/AAPL/profile",
+    "https://www.apple.com/newsroom/pdfs/fy2026-q1/FY26_Q1_Consolidated_Financial_Statements.pdf",
+    "https://www.youtube.com/watch?v=LTIVPZxuT80",
+    "https://www.marketbeat.com/stocks/NASDAQ/AAPL/financials",
+    "https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results",
+    "https://www.apple.com/newsroom/2026/04/apple-reports-second-quarter-results"
+  ]
+}

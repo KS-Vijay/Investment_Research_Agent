@@ -1,0 +1,31 @@
+{
+  "companyName": "Substack",
+  "tickerSymbol": null,
+  "decision": "Invest",
+  "confidence": 85,
+  "reasoning": [
+    "Substack demonstrates strong financial growth, with consistent increases in annualized revenue and a rapidly expanding paid subscriber base.",
+    "The company has achieved significant investor confidence, evidenced by a $1.1B valuation and a $100M Series C funding round.",
+    "Effective internal growth mechanisms, such as recommendations and the internal feed, contribute significantly to paid conversions.",
+    "Expansion beyond newsletters into podcasts and video content broadens Substack's market reach and potential for future growth."
+  ],
+  "risks": [
+    "Defection of high-revenue creators to competing platforms due to Substack's 10% platform fee.",
+    "Barbelled retention, indicating a heavy reliance on a small number of top earners for a significant portion of GMV.",
+    "Intense competition from alternative publishing platforms that may offer more attractive terms or features.",
+    "Potential pressure to reduce platform fees or introduce more value-add monetization features to retain top talent."
+  ],
+  "businessSummary": "Substack is an online platform that provides publishing, payment, analytics, and design infrastructure for independent writers, podcasters, and video creators. Its core business model enables these creators to build and monetize their audience directly through subscription-based content, allowing them to reclaim the economics and control of their work.",
+  "sources": [
+    "https://research.contrary.com/company/substack",
+    "https://www.youtube.com/watch?v=-uEieS7yHHc",
+    "https://en.wikipedia.org/wiki/Substack",
+    "https://www.nytimes.com/2025/07/17/business/substack-fundraising-social-network.html",
+    "https://substack.com/about",
+    "https://fueler.io/blog/substack-usage-revenue-valuation-growth-statistics",
+    "https://sacra.com/c/substack",
+    "https://rscapital.substack.com/p/portfolio-update-2025-performance",
+    "https://hightechinvesting.substack.com/p/monday-stock-after-q1-2026-strong",
+    "https://businessoftv.substack.com/p/takeaways-from-netflixs-2025-earnings"
+  ]
+}

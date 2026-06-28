@@ -1,0 +1,32 @@
+{
+  "companyName": "Tesla",
+  "tickerSymbol": "TSLA",
+  "decision": "Invest",
+  "confidence": 75,
+  "reasoning": [
+    "Return to year-over-year revenue and EPS growth in Q1 2026, signaling a potential turnaround after a challenging 2025.",
+    "Strong growth in the energy generation and storage segment, diversifying revenue streams beyond just electric vehicles.",
+    "Significant potential from new ventures like Robotaxis and unsupervised Full Self-Driving (FSD), which could unlock substantial future revenue.",
+    "Robust cash position of $44.1B provides financial stability and flexibility for future investments and navigating market challenges.",
+    "Pioneering competitive position in EVs and energy solutions, with an integrated ecosystem and technological leadership."
+  ],
+  "risks": [
+    "Recent significant declines in automotive revenue, vehicle deliveries, and GAAP net income in 2025, indicating core business challenges.",
+    "Intensifying competitive pressures in the global EV market, potentially impacting market share and profitability.",
+    "Reliance on the successful execution and adoption of speculative new ventures like Robotaxis and FSD for future growth.",
+    "Potential impact of discontinuing Model S and X production on product portfolio diversity and premium segment sales."
+  ],
+  "businessSummary": "Tesla designs, develops, manufactures, and sells electric vehicles (EVs) and energy generation and storage systems. Its business model integrates vehicle sales, servicing, and charging infrastructure, and is expanding into new areas like a rental model and autonomous driving (FSD/Robotaxis).",
+  "sources": [
+    "https://www.youtube.com/watch?v=TYe4Yw0M3EI",
+    "https://seekingalpha.com/article/4913817-tesla-the-future-looks-bright-the-stock-does-not",
+    "https://www.forbes.com/companies/tesla",
+    "https://www.investopedia.com/articles/active-trading/072115/what-makes-teslas-business-model-different.asp",
+    "https://www.businessinsider.com/tesla",
+    "https://www.cnbc.com/2026/01/28/tesla-tsla-2025-q4-earnings.html",
+    "https://electrek.co/2026/04/22/tesla-tsla-q1-2026-financial-results",
+    "https://public.com/stocks/tsla/earnings",
+    "https://ir.tesla.com/_flysystem/s3/sec/000162828026003837/tsla-20260128-gen.pdf",
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf"
+  ]
+}
