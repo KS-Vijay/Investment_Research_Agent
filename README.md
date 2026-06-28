@@ -1,8 +1,8 @@
-# Antigravity — AI Investment Research Agent
+# AI Investment Research Agent
 
 ## 1. Overview
 
-Antigravity is a web application where a user types a company name, clicks **Research**, and an AI agent investigates that company and returns an **Invest / Pass** recommendation with a confidence score, reasoning, key risks, and source URLs. It is built with Next.js, LangGraph.js, and Google Gemini as the LLM.
+A web application where a user types a company name, clicks **Research**, and an AI agent investigates that company and returns an **Invest / Pass** recommendation with a confidence score, reasoning, key risks, and source URLs. It is built with Next.js, LangGraph.js, and Google Gemini as the LLM.
 
 ---
 
@@ -11,7 +11,7 @@ Antigravity is a web application where a user types a company name, clicks **Res
 ```bash
 # 1. Clone the repository
 git clone <repo-url>
-cd agent
+cd <dir>
 
 # 2. Install dependencies
 npm install
