@@ -1,5 +1,7 @@
 # AI Investment Research Agent
 
+## Live Link - [https://duediligenceagent.vercel.app](DueDiligenceAI)
+
 ## 1. Overview
 
 A web application where a user types a company name, clicks **Research**, and an AI agent investigates that company and returns an **Invest / Pass** recommendation with a confidence score, reasoning, key risks, and source URLs. It is built with Next.js, LangGraph.js, and Google Gemini as the LLM.
