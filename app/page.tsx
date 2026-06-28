@@ -77,8 +77,8 @@ export default function Home() {
   return (
     <main className="container">
       <header className="app-header">
-        <h1 className="app-title">Antigravity</h1>
-        <p className="app-subtitle">AI Investment Research Agent</p>
+        <h1 className="app-title">DueDiligence AI</h1>
+        <p className="app-subtitle">Investment Research Agent</p>
       </header>
 
       <section className="search-card">
